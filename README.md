@@ -41,4 +41,6 @@ Ogni cartella Java è un progetto Eclipse importabile direttamente nel workspace
 | `LabMandelbrot-MT` | Evoluzione di LabMandelbrot-Eventi con supporto multithread nella creazione dell'insieme |
 | `c-lez-misc` |  |
 | `clab-calc` | Un esempio similie alla calcolatrice CLI Java ma con puntatori a funzioni C ed una gestione multifile del progetto |
+| `LabMandelbrot-XTRA` | Evoluzione di `LabMandelbrot-MT` |
+| `LabAsteroids-01` | Asteroid - single player - versione base |
 <!-- /progetti -->
