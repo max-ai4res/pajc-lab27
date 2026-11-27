@@ -9,15 +9,13 @@ import javax.swing.JPanel;
 import it.unibs.pajc.model.*;
 
 public class PnlUniverso extends JPanel {
-	protected Universo universo;
 	protected Fotogramma fotogramma;
 	
-	public PnlUniverso(Universo u) {
-		this.universo = u;
+	public PnlUniverso() {
 	}
 	
 	private double scala() {
-		return Math.min(getWidth() / universo.larghezza(), getHeight() / universo.altezza());
+		return Math.min(getWidth() / fotogramma.larghezza(), getHeight() / fotogramma.altezza());
 	}
 	
 	private Rectangle2D campo() {
@@ -52,8 +50,8 @@ public class PnlUniverso extends JPanel {
 	@Override
 	protected void paintComponent(Graphics g) {
 		super.paintComponent(g);
-		this.fotogramma = this.universo.fotogramma();
-		
+		if(fotogramma == null)
+			return;
 		Graphics2D g2 = (Graphics2D) g;
 		g2.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
 		
@@ -79,6 +77,11 @@ public class PnlUniverso extends JPanel {
             p.lineTo(v.x(), v.y());
         p.closePath();
         return p;
+	}
+
+	public void mostra(Fotogramma fotogramma) {
+		this.fotogramma = fotogramma;
+		repaint();
 	}
 
 }

@@ -22,4 +22,14 @@ public class Universo {
 		sagome.add(navicella.sagoma());
 		return new Fotogramma(0, larghezza, altezza, sagome);
 	}
+
+	public void applicaComandi(Comandi comandi) {
+		navicella.applicaComandi(comandi);
+		
+	}
+
+	public void stepNext(double dt) {
+		navicella.stepNext(dt, larghezza, altezza);
+		
+	}
 }

@@ -23,4 +23,22 @@ public class Spaceship extends Entita {
 	public double raggio() { return 0.9; }
 
 	
+	private Comandi comandi;
+	public void applicaComandi(Comandi comandi) {
+		this.comandi = comandi;
+	}
+	
+	public final void stepNext(double dt, double larghezza, double altezza) {
+		velocitaAngolare = comandi.giro() * Math.toRadians(240) * dt * 5 ;
+		if(comandi.spinta())
+			velocita = velocita.piu(Vec2.polare(12 *dt, angolo));
+		
+		velocita = velocita.per(Math.exp(-0.35 * dt));
+		
+		angolo += velocitaAngolare * dt;
+		posizione = posizione.piu(velocita.per(dt));
+		eta += dt;
+	}
+
+	
 }

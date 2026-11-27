@@ -5,6 +5,8 @@ import java.awt.EventQueue;
 
 import javax.swing.JFrame;
 
+import it.unibs.pajc.controller.Controller;
+import it.unibs.pajc.controller.ControllerLocale;
 import it.unibs.pajc.model.Universo;
 import it.unibs.pajc.view.PnlUniverso;
 
@@ -33,7 +35,7 @@ public class AsteroidsApp {
 	 */
 	
 	Universo universo;
-	
+	Controller controller;
 	public AsteroidsApp() {
 		universo = new Universo(40, 25);
 		initialize();
@@ -48,8 +50,11 @@ public class AsteroidsApp {
 		frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		
 		
-		PnlUniverso pnl = new PnlUniverso(universo);
+		PnlUniverso pnl = new PnlUniverso();
 		frame.getContentPane().add(pnl, BorderLayout.CENTER);
+		
+		
+		controller = new ControllerLocale(universo, pnl);
 	}
 
 }
