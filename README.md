@@ -43,4 +43,5 @@ Ogni cartella Java è un progetto Eclipse importabile direttamente nel workspace
 | `clab-calc` | Un esempio similie alla calcolatrice CLI Java ma con puntatori a funzioni C ed una gestione multifile del progetto |
 | `LabMandelbrot-XTRA` | Evoluzione di `LabMandelbrot-MT` |
 | `LabAsteroids-01` | Asteroid - single player - versione base |
+| `LabAsteroids-02` | Evoluzione di `LabAsteroids-01` |
 <!-- /progetti -->
