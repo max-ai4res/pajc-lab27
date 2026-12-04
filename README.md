@@ -44,4 +44,5 @@ Ogni cartella Java è un progetto Eclipse importabile direttamente nel workspace
 | `LabMandelbrot-XTRA` | Evoluzione di `LabMandelbrot-MT` |
 | `LabAsteroids-01` | Asteroid - single player - versione base |
 | `LabAsteroids-02` | Asteroid: ora l'astronave ha motore ed armi funzionanti! |
+| `LabAsteroids-03` | Arrivano gli asteroidi e le collisioni! |
 <!-- /progetti -->
