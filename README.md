@@ -47,4 +47,5 @@ Ogni cartella Java è un progetto Eclipse importabile direttamente nel workspace
 | `LabAsteroids-03` | Arrivano gli asteroidi e le collisioni! |
 | `LezReflection` |  |
 | `LabAsteroids-03A` | Prepariamoci per andare in rete, serializziamo i dati e gestiamo un universo con più utenti |
+| `LabAsteroids-04` | ...ed ora anche in rete! |
 <!-- /progetti -->
