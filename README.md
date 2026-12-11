@@ -45,4 +45,6 @@ Ogni cartella Java è un progetto Eclipse importabile direttamente nel workspace
 | `LabAsteroids-01` | Asteroid - single player - versione base |
 | `LabAsteroids-02` | Asteroid: ora l'astronave ha motore ed armi funzionanti! |
 | `LabAsteroids-03` | Arrivano gli asteroidi e le collisioni! |
+| `LezReflection` |  |
+| `LabAsteroids-03A` | Prepariamoci per andare in rete, serializziamo i dati e gestiamo un universo con più utenti |
 <!-- /progetti -->
